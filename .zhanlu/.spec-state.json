@@ -1,0 +1,17 @@
+{
+  "initialized": true,
+  "lastUpdate": 1782606385959,
+  "version": "1.0.0",
+  "scriptCount": 10,
+  "templateCount": 5,
+  "integrity": {
+    "scriptsValid": true,
+    "templatesValid": true,
+    "missingFiles": []
+  },
+  "metadata": {
+    "initializedAt": 1782586722603,
+    "platform": "win32",
+    "extensionVersion": "1.0.0"
+  }
+}
